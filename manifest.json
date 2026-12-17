@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "YouTube Focus",
+  "version": "1.0.3",
+  "description": "Hides YouTube navigation and recommendation surfaces while keeping search and playback.",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "youtube-focus@a-polle.github.io",
+      "strict_min_version": "142.0",
+      "data_collection_permissions": {
+        "required": [
+          "none"
+        ]
+      }
+    }
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/*"
+      ],
+      "js": [
+        "content.js"
+      ],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}
